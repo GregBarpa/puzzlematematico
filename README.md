@@ -45,4 +45,7 @@ Los STL están en milímetros. Ábrelos con tu laminador habitual (Bambu Studio,
 
 ## Licencia
 
-Este repositorio no incluye una licencia de uso. Salvo autorización expresa del autor, todos los derechos están reservados.
+© 2026 GregBarpa.
+
+- **Contenido** (`PDF/`, `3D/`, textos y documentación): [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, redistribuir, modificar y usar comercialmente, siempre que cites la autoría («GregBarpa — Puzzle Matemático», https://github.com/GregBarpa/puzzlematematico), enlaces a la licencia e indiques si hiciste cambios. Texto completo en [`LICENSE`](LICENSE).
+- **Sitio web** (`index.html`, `descargas.html`, `favicon.svg`, `assets/`): licencia [MIT](LICENSE-MIT.txt).
