@@ -1,6 +1,6 @@
 # Puzzle Matemático
 
-Ficheros para construir e imprimir el Puzzle Matemático: libros de patrones en PDF, piezas y tablero en 3MF para impresión 3D, y un generador web de patrones.
+Ficheros para construir e imprimir el Puzzle Matemático: libros de patrones en PDF, piezas y tablero en STL para impresión 3D, y un generador web de patrones.
 
 **Web:** https://gregbarpa.github.io/puzzlematematico/
 
@@ -24,15 +24,15 @@ Cada libro contiene 108 patrones con líneas de corte. La cuadrícula del nombre
 
 ### Piezas 3D (`3D/`)
 
-Archivos 3MF listos para laminar. El juego completo necesita **8 trapecios, 8 triángulos y 1 tablero**.
+Archivos STL en milímetros, un archivo por pieza. El juego completo necesita **8 trapecios, 8 triángulos y 1 tablero**.
 
-| Archivo | Contenido | Enlace |
-| --- | --- | --- |
-| `Pieza2.3mf` | Plancha con 4 trapecios + 4 triángulos. Imprimir **2 veces** para completar las 8 + 8 piezas. | [Pieza2.3mf](3D/Pieza2.3mf) |
-| `Pieza1.3mf` | 1 trapecio suelto (repuesto o prueba). | [Pieza1.3mf](3D/Pieza1.3mf) |
-| `Tablero.3mf` | Tablero 4×4 de 116 × 116 mm. | [Tablero.3mf](3D/Tablero.3mf) |
+| Archivo | Pieza | Dimensiones | Unidades | Enlace |
+| --- | --- | --- | --- | --- |
+| `trapecio.STL` | Trapecio | 50 × 25 × 25 mm | 8 | [trapecio.STL](3D/trapecio.STL) |
+| `triangulo.STL` | Triángulo | 25 × 25 × 25 mm | 8 | [triangulo.STL](3D/triangulo.STL) |
+| `tablero.STL` | Tablero 4×4 | 116 × 116 × 15 mm | 1 | [tablero.STL](3D/tablero.STL) |
 
-Los 3MF se generaron con Bambu Studio (boquilla de 0,4 mm y capa de 0,2 mm). Ábrelos con Bambu Studio, OrcaSlicer u otro laminador compatible con 3MF y revisa la configuración de impresión antes de laminar.
+Los STL están en milímetros. Ábrelos con tu laminador habitual (Bambu Studio, OrcaSlicer, PrusaSlicer, Cura…) y revisa la configuración de impresión antes de laminar.
 
 ### Web
 
