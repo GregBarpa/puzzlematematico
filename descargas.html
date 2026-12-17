@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#16161e" />
+    <meta name="description" content="Descarga los libros de patrones en PDF y las piezas 3D del Puzzle Matemático." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Descargas | Puzzle Matemático</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        background: #16161e;
+        color: #dcdce6;
+        font-family: system-ui, -apple-system, sans-serif;
+        line-height: 1.5;
+        padding: 24px 16px 48px;
+      }
+      main { max-width: 760px; margin: 0 auto; }
+      a { color: #5a96ff; }
+      a:hover { color: #8ab4ff; }
+      h1 { font-size: 26px; color: #fafaff; margin-bottom: 6px; }
+      h2 { font-size: 18px; color: #e8a020; margin: 32px 0 10px; }
+      p.lead { color: #a8a8bc; margin-bottom: 8px; }
+      .back { display: inline-block; margin-bottom: 20px; font-weight: 600; text-decoration: none; }
+      .back:hover { text-decoration: underline; }
+      ul { list-style: none; display: grid; gap: 8px; }
+      li {
+        background: #20202c;
+        border: 1px solid #343446;
+        border-radius: 8px;
+        padding: 12px 14px;
+      }
+      li a { font-weight: 700; text-decoration: none; }
+      li a:hover { text-decoration: underline; }
+      .meta { display: block; color: #78788c; font-size: 13px; margin-top: 2px; }
+      .note {
+        margin-top: 16px;
+        padding: 12px 14px;
+        border-left: 3px solid #e8a020;
+        background: #1c1c26;
+        border-radius: 4px;
+        font-size: 14px;
+        color: #b8b8c8;
+      }
+      footer { margin-top: 40px; color: #78788c; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="./">&larr; Volver al generador de patrones</a>
+      <h1>Descargas</h1>
+      <p class="lead">Libros de patrones en PDF y piezas 3D para imprimir.</p>
+
+      <h2>Patrones en PDF</h2>
+      <p class="lead">Cada libro contiene 108 patrones con líneas de corte. La cuadrícula del nombre indica cuántos patrones caben por hoja.</p>
+      <ul>
+        <li>
+          <a href="./PDF/patrones-aprendiz-1x1.pdf" download>Patrones Aprendiz 1×1</a>
+          <span class="meta">108 patrones, 1 por hoja (108 páginas) · 63 KB</span>
+        </li>
+        <li>
+          <a href="./PDF/patrones-aprendiz-2x2.pdf" download>Patrones Aprendiz 2×2</a>
+          <span class="meta">108 patrones, 4 por hoja (27 páginas) · 42 KB</span>
+        </li>
+        <li>
+          <a href="./PDF/patrones-aprendiz-3x3.pdf" download>Patrones Aprendiz 3×3</a>
+          <span class="meta">108 patrones, 9 por hoja (12 páginas) · 37 KB</span>
+        </li>
+        <li>
+          <a href="./PDF/patrones-experto-1x1.pdf" download>Patrones Experto 1×1</a>
+          <span class="meta">108 patrones, 1 por hoja (108 páginas) · 73 KB</span>
+        </li>
+        <li>
+          <a href="./PDF/patrones-experto-2x2.pdf" download>Patrones Experto 2×2</a>
+          <span class="meta">108 patrones, 4 por hoja (27 páginas) · 48 KB</span>
+        </li>
+        <li>
+          <a href="./PDF/patrones-experto-3x3.pdf" download>Patrones Experto 3×3</a>
+          <span class="meta">108 patrones, 9 por hoja (12 páginas) · 43 KB</span>
+        </li>
+      </ul>
+
+      <h2>Piezas 3D</h2>
+      <p class="lead">Archivos 3MF listos para laminar. Para completar el juego necesitas 8 trapecios, 8 triángulos y 1 tablero.</p>
+      <ul>
+        <li>
+          <a href="./3D/Pieza2.3mf" download>Pieza2.3mf</a>
+          <span class="meta">Plancha con 4 trapecios + 4 triángulos · imprimir 2 veces · 40 KB</span>
+        </li>
+        <li>
+          <a href="./3D/Pieza1.3mf" download>Pieza1.3mf</a>
+          <span class="meta">1 trapecio suelto (repuesto o prueba) · 26 KB</span>
+        </li>
+        <li>
+          <a href="./3D/Tablero.3mf" download>Tablero.3mf</a>
+          <span class="meta">Tablero 4×4 de 116 × 116 mm · 31 KB</span>
+        </li>
+      </ul>
+
+      <div class="note">
+        Los 3MF se generaron con Bambu Studio (boquilla de 0,4 mm y capa de 0,2 mm). Ábrelos con Bambu Studio, OrcaSlicer u otro laminador compatible con 3MF; revisa la configuración de impresión antes de laminar.
+      </div>
+
+      <footer>
+        <a href="https://github.com/GregBarpa/puzzlematematico">Repositorio en GitHub</a>
+      </footer>
+    </main>
+  </body>
+</html>
